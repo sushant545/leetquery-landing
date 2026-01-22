@@ -1,19 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LeetQuery - The Operating System for Data Analysts</title>
     <meta name="description" content="Master SQL, build real-world portfolios, and crack top-tier data roles.">
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -59,6 +60,7 @@
             -webkit-text-fill-color: transparent;
             background-image: linear-gradient(to right, #3b82f6, #14b8a6);
         }
+
         .glass-card {
             background: rgba(30, 41, 59, 0.4);
             backdrop-filter: blur(12px);
@@ -67,19 +69,22 @@
         }
     </style>
 </head>
+
 <body class="bg-slate-900 text-slate-100 antialiased selection:bg-electric-blue selection:text-white overflow-x-hidden">
 
     <!-- Navbar -->
     <nav class="fixed w-full z-50 top-0 start-0 border-b border-white/5 bg-slate-900/80 backdrop-blur-md">
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between mx-auto p-4">
             <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse group">
-                <div class="w-8 h-8 rounded bg-gradient-to-br from-electric-blue to-electric-teal flex items-center justify-center text-white shadow-lg group-hover:shadow-electric-blue/50 transition-all duration-300">
+                <div
+                    class="w-8 h-8 rounded bg-gradient-to-br from-electric-blue to-electric-teal flex items-center justify-center text-white shadow-lg group-hover:shadow-electric-blue/50 transition-all duration-300">
                     <i class="fa-solid fa-database text-sm"></i>
                 </div>
                 <span class="self-center text-xl font-bold whitespace-nowrap tracking-tight">LeetQuery</span>
             </a>
             <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
-                <a href="#waitlist" class="text-white bg-white/10 hover:bg-white/20 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 text-center transition-all border border-white/10 hover:border-white/20">
+                <a href="#waitlist"
+                    class="text-white bg-white/10 hover:bg-white/20 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 text-center transition-all border border-white/10 hover:border-white/20">
                     Get Early Access
                 </a>
             </div>
@@ -89,33 +94,43 @@
     <!-- Hero Section -->
     <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
         <!-- Background Blur/Glow Effects -->
-        <div class="absolute top-0 -left-4 w-72 h-72 bg-electric-blue rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob"></div>
-        <div class="absolute top-0 -right-4 w-72 h-72 bg-electric-teal rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob animation-delay-2000"></div>
-        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob animation-delay-4000"></div>
+        <div
+            class="absolute top-0 -left-4 w-72 h-72 bg-electric-blue rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob">
+        </div>
+        <div
+            class="absolute top-0 -right-4 w-72 h-72 bg-electric-teal rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob animation-delay-2000">
+        </div>
+        <div
+            class="absolute -bottom-8 left-20 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob animation-delay-4000">
+        </div>
 
         <div class="py-8 px-4 mx-auto max-w-screen-xl text-center lg:py-16 relative z-10">
             <!-- Badge -->
-            <div class="inline-flex items-center justify-between px-1 py-1 pr-4 mb-7 text-sm text-blue-300 bg-blue-900/30 rounded-full border border-blue-500/30 hover:bg-blue-900/50 transition-colors cursor-default">
-                <span class="text-xs bg-blue-500 rounded-full text-white px-3 py-1.5 mr-3 animate-pulse-slow font-semibold tracking-wide">COMING SOON</span> 
+            <div
+                class="inline-flex items-center justify-between px-1 py-1 pr-4 mb-7 text-sm text-blue-300 bg-blue-900/30 rounded-full border border-blue-500/30 hover:bg-blue-900/50 transition-colors cursor-default">
+                <span
+                    class="text-xs bg-blue-500 rounded-full text-white px-3 py-1.5 mr-3 animate-pulse-slow font-semibold tracking-wide">COMING
+                    SOON</span>
                 <span class="text-sm font-medium">Join us for the launch</span>
                 <i class="fa-solid fa-chevron-right ml-2 text-xs"></i>
             </div>
-            
+
             <h1 class="mb-4 text-4xl font-extrabold tracking-tight leading-none text-white md:text-5xl lg:text-6xl">
                 The Operating System for <br class="hidden md:block" />
                 <span class="text-gradient">Data Analysts.</span>
             </h1>
             <p class="mb-8 text-lg font-normal text-slate-400 lg:text-xl sm:px-16 lg:px-48 max-w-4xl mx-auto">
-                Master SQL, build real-world portfolios, and crack top-tier data roles. 
+                Master SQL, build real-world portfolios, and crack top-tier data roles.
                 The all-in-one platform for serious analysts.
             </p>
             <div class="flex flex-col space-y-4 sm:flex-row sm:justify-center sm:space-y-0 sm:space-x-4">
-                <a href="mailto:info@leetquery.com?subject=Join LeetQuery Waitlist" class="inline-flex justify-center items-center py-3 px-6 text-base font-medium text-center text-white rounded-lg bg-gradient-to-r from-blue-600 to-teal-500 hover:from-blue-700 hover:to-teal-600 focus:ring-4 focus:ring-blue-300/50 shadow-lg shadow-blue-500/30 transition-all hover:scale-105">
+                <a href="mailto:info@leetquery.com?subject=Join LeetQuery Waitlist"
+                    class="inline-flex justify-center items-center py-3 px-6 text-base font-medium text-center text-white rounded-lg bg-gradient-to-r from-blue-600 to-teal-500 hover:from-blue-700 hover:to-teal-600 focus:ring-4 focus:ring-blue-300/50 shadow-lg shadow-blue-500/30 transition-all hover:scale-105">
                     Join Waitlist
                     <i class="fa-solid fa-arrow-right ml-2"></i>
                 </a>
             </div>
-            
+
             <!-- Trust/Status line for verification "Built for..." -->
             <p class="mt-8 text-sm text-slate-500 font-medium">
                 Built for scalable data education.
@@ -128,32 +143,39 @@
         <div class="py-8 px-4 mx-auto max-w-screen-xl lg:py-16">
             <div class="mx-auto max-w-screen-sm text-center mb-16">
                 <h2 class="mb-4 text-3xl tracking-tight font-extrabold text-white">Why We Exist</h2>
-                <p class="font-light text-slate-400 lg:text-xl sm:text-xl">The current path to becoming a data analyst is broken.</p>
-            </div> 
+                <p class="font-light text-slate-400 lg:text-xl sm:text-xl">The current path to becoming a data analyst
+                    is broken.</p>
+            </div>
             <div class="grid gap-8 mb-6 lg:mb-16 md:grid-cols-3">
                 <!-- Card 1 -->
                 <div class="glass-card rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300">
-                    <div class="flex justify-center items-center mb-4 w-12 h-12 rounded-lg bg-red-500/10 text-red-400 lg:h-14 lg:w-14">
+                    <div
+                        class="flex justify-center items-center mb-4 w-12 h-12 rounded-lg bg-red-500/10 text-red-400 lg:h-14 lg:w-14">
                         <i class="fa-solid fa-video text-xl"></i>
                     </div>
                     <h3 class="mb-2 text-xl font-bold dark:text-white">Passive Learning</h3>
-                    <p class="text-slate-400">Watching infinite tutorials gives a false sense of progress. You can't learn to query by just watching.</p>
+                    <p class="text-slate-400">Watching infinite tutorials gives a false sense of progress. You can't
+                        learn to query by just watching.</p>
                 </div>
                 <!-- Card 2 -->
                 <div class="glass-card rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300">
-                    <div class="flex justify-center items-center mb-4 w-12 h-12 rounded-lg bg-yellow-500/10 text-yellow-400 lg:h-14 lg:w-14">
+                    <div
+                        class="flex justify-center items-center mb-4 w-12 h-12 rounded-lg bg-yellow-500/10 text-yellow-400 lg:h-14 lg:w-14">
                         <i class="fa-solid fa-database text-xl"></i>
                     </div>
                     <h3 class="mb-2 text-xl font-bold dark:text-white">No Real Context</h3>
-                    <p class="text-slate-400">Practice datasets are often too clean and simplistic. Real world data is messy, huge, and disjointed.</p>
+                    <p class="text-slate-400">Practice datasets are often too clean and simplistic. Real world data is
+                        messy, huge, and disjointed.</p>
                 </div>
                 <!-- Card 3 -->
                 <div class="glass-card rounded-2xl p-8 hover:-translate-y-2 transition-transform duration-300">
-                    <div class="flex justify-center items-center mb-4 w-12 h-12 rounded-lg bg-orange-500/10 text-orange-400 lg:h-14 lg:w-14">
+                    <div
+                        class="flex justify-center items-center mb-4 w-12 h-12 rounded-lg bg-orange-500/10 text-orange-400 lg:h-14 lg:w-14">
                         <i class="fa-solid fa-toolbox text-xl"></i>
                     </div>
                     <h3 class="mb-2 text-xl font-bold dark:text-white">Fragmented Tools</h3>
-                    <p class="text-slate-400">Switching between YouTube, generic SQL editors, and documentation disrupts your flow.</p>
+                    <p class="text-slate-400">Switching between YouTube, generic SQL editors, and documentation disrupts
+                        your flow.</p>
                 </div>
             </div>
         </div>
@@ -166,31 +188,37 @@
                 <h2 class="mb-4 text-3xl tracking-tight font-extrabold text-white">The LeetQuery Ecosystem</h2>
                 <p class="font-light text-slate-400 lg:text-xl">Everything you need to go from beginner to hired.</p>
             </div>
-            
+
             <div class="space-y-8 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-8 md:space-y-0">
                 <!-- Feature 1 -->
-                <div class="p-6 rounded-2xl border border-slate-700/50 bg-slate-800/50 hover:bg-slate-800 transition-colors group">
+                <div
+                    class="p-6 rounded-2xl border border-slate-700/50 bg-slate-800/50 hover:bg-slate-800 transition-colors group">
                     <div class="mb-4 text-electric-blue group-hover:scale-110 transition-transform origin-left">
                         <i class="fa-solid fa-terminal text-3xl"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white">SQL Practice Lab</h3>
-                    <p class="text-slate-400">Browser-based SQL execution environment. Run queries against real Postgres databases instantly without setup.</p>
+                    <p class="text-slate-400">Browser-based SQL execution environment. Run queries against real Postgres
+                        databases instantly without setup.</p>
                 </div>
                 <!-- Feature 2 -->
-                <div class="p-6 rounded-2xl border border-slate-700/50 bg-slate-800/50 hover:bg-slate-800 transition-colors group">
+                <div
+                    class="p-6 rounded-2xl border border-slate-700/50 bg-slate-800/50 hover:bg-slate-800 transition-colors group">
                     <div class="mb-4 text-electric-teal group-hover:scale-110 transition-transform origin-left">
                         <i class="fa-solid fa-briefcase text-3xl"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white">Project Simulations</h3>
-                    <p class="text-slate-400">End-to-end business case studies. Solve actual problems faced by companies like Uber, Airbnb, and Spotify.</p>
+                    <p class="text-slate-400">End-to-end business case studies. Solve actual problems faced by companies
+                        like Uber, Airbnb, and Spotify.</p>
                 </div>
                 <!-- Feature 3 -->
-                <div class="p-6 rounded-2xl border border-slate-700/50 bg-slate-800/50 hover:bg-slate-800 transition-colors group">
+                <div
+                    class="p-6 rounded-2xl border border-slate-700/50 bg-slate-800/50 hover:bg-slate-800 transition-colors group">
                     <div class="mb-4 text-purple-400 group-hover:scale-110 transition-transform origin-left">
                         <i class="fa-solid fa-file-contract text-3xl"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-white">LeetQuery Resume Builder</h3>
-                    <p class="text-slate-400">ATS-optimized templates for data roles. Auto-generate bullet points based on your completed simulations.</p>
+                    <p class="text-slate-400">ATS-optimized templates for data roles. Auto-generate bullet points based
+                        on your completed simulations.</p>
                 </div>
             </div>
         </div>
@@ -198,7 +226,9 @@
 
     <!-- Waitlist / Trust Section -->
     <section id="waitlist" class="bg-gradient-to-b from-slate-900 to-slate-950 py-24 relative overflow-hidden">
-        <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 brightness-100 contrast-150"></div>
+        <div
+            class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 brightness-100 contrast-150">
+        </div>
         <div class="py-16 px-4 mx-auto max-w-screen-xl text-center relative z-10">
             <h2 class="mb-6 text-4xl font-extrabold tracking-tight leading-none text-white md:text-5xl">
                 Join the movement.
@@ -206,14 +236,15 @@
             <p class="mb-10 text-lg font-light text-slate-300 md:text-xl lg:px-48">
                 We are building the standard for data education. Secure your spot in line.
             </p>
-            
+
             <div class="flex flex-col space-y-4 sm:flex-row sm:justify-center sm:space-y-0 text-center">
-                 <a href="mailto:info@leetquery.com?subject=Join LeetQuery Waitlist" class="text-white bg-slate-800 hover:bg-slate-700 border border-slate-600 focus:ring-4 focus:outline-none focus:ring-slate-700 font-medium rounded-lg text-lg px-8 py-4 text-center inline-flex items-center justify-center transition-all">
+                <a href="mailto:info@leetquery.com?subject=Join LeetQuery Waitlist"
+                    class="text-white bg-slate-800 hover:bg-slate-700 border border-slate-600 focus:ring-4 focus:outline-none focus:ring-slate-700 font-medium rounded-lg text-lg px-8 py-4 text-center inline-flex items-center justify-center transition-all">
                     <i class="fa-solid fa-envelope mr-3 text-slate-400"></i>
                     info@leetquery.com
                 </a>
             </div>
-            
+
             <p class="mt-8 text-sm text-slate-500">
                 For inquiries or partnership, email us directly.
             </p>
@@ -223,21 +254,131 @@
     <!-- Footer -->
     <footer class="bg-slate-950 border-t border-slate-800">
         <div class="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
-            <span class="text-sm text-slate-500 sm:text-center">© 2026 <a href="#" class="hover:underline hover:text-white transition-colors">LeetQuery</a>. All Rights Reserved.
+            <span class="text-sm text-slate-500 sm:text-center">© 2026 <a href="#"
+                    class="hover:underline hover:text-white transition-colors">LeetQuery</a>. All Rights Reserved.
             </span>
             <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-slate-500 sm:mt-0">
                 <li>
-                    <a href="#" class="hover:underline hover:text-white transition-colors me-4 md:me-6">Privacy Policy</a>
+                    <button onclick="openModal('privacyModal')"
+                        class="hover:underline hover:text-white transition-colors me-4 md:me-6 bg-transparent border-0 cursor-pointer">Privacy
+                        Policy</button>
                 </li>
                 <li>
-                    <a href="#" class="hover:underline hover:text-white transition-colors me-4 md:me-6">Terms of Service</a>
+                    <button onclick="openModal('termsModal')"
+                        class="hover:underline hover:text-white transition-colors me-4 md:me-6 bg-transparent border-0 cursor-pointer">Terms
+                        of Service</button>
                 </li>
                 <li>
-                    <a href="#" class="hover:underline hover:text-white transition-colors">Cookie Policy</a>
+                    <button onclick="openModal('cookieModal')"
+                        class="hover:underline hover:text-white transition-colors bg-transparent border-0 cursor-pointer">Cookie
+                        Policy</button>
                 </li>
             </ul>
         </div>
     </footer>
 
+    <!-- Modals -->
+    <!-- Privacy Modal -->
+    <div id="privacyModal"
+        class="fixed inset-0 z-[60] hidden overflow-y-auto overflow-x-hidden flex items-center justify-center backdrop-blur-sm bg-slate-900/50">
+        <div class="relative w-full max-w-2xl max-h-full p-4">
+            <div class="relative bg-slate-800 rounded-lg shadow-2xl border border-slate-700">
+                <div class="flex items-center justify-between p-4 md:p-5 border-b rounded-t border-slate-700">
+                    <h3 class="text-xl font-semibold text-white">Privacy Policy</h3>
+                    <button onclick="closeModal('privacyModal')" type="button"
+                        class="text-slate-400 bg-transparent hover:bg-slate-700 hover:text-white rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="p-4 md:p-5 space-y-4">
+                    <p class="text-base leading-relaxed text-slate-300">
+                        At LeetQuery, we are committed to protecting your privacy. We collect your email address solely
+                        for the purpose of managing our waitlist and notifying you of our launch.
+                    </p>
+                    <p class="text-base leading-relaxed text-slate-300">
+                        We do not sell, trade, or otherwise transfer your personally identifiable information to outside
+                        parties. Your data is secured with industry-standard encryption and we strictly adhere to data
+                        protection regulations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms Modal -->
+    <div id="termsModal"
+        class="fixed inset-0 z-[60] hidden overflow-y-auto overflow-x-hidden flex items-center justify-center backdrop-blur-sm bg-slate-900/50">
+        <div class="relative w-full max-w-2xl max-h-full p-4">
+            <div class="relative bg-slate-800 rounded-lg shadow-2xl border border-slate-700">
+                <div class="flex items-center justify-between p-4 md:p-5 border-b rounded-t border-slate-700">
+                    <h3 class="text-xl font-semibold text-white">Terms of Service</h3>
+                    <button onclick="closeModal('termsModal')" type="button"
+                        class="text-slate-400 bg-transparent hover:bg-slate-700 hover:text-white rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="p-4 md:p-5 space-y-4">
+                    <p class="text-base leading-relaxed text-slate-300">
+                        By accessing LeetQuery, you agree to these Terms of Service. LeetQuery is currently in
+                        pre-launch status. All content and services are provided "as is" without warranty of any kind.
+                    </p>
+                    <p class="text-base leading-relaxed text-slate-300">
+                        We reserve the right to modify or discontinue the service at any time. You agree to use the
+                        platform for lawful educational purposes only and not to reverse engineer or attack our
+                        infrastructure.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Modal -->
+    <div id="cookieModal"
+        class="fixed inset-0 z-[60] hidden overflow-y-auto overflow-x-hidden flex items-center justify-center backdrop-blur-sm bg-slate-900/50">
+        <div class="relative w-full max-w-2xl max-h-full p-4">
+            <div class="relative bg-slate-800 rounded-lg shadow-2xl border border-slate-700">
+                <div class="flex items-center justify-between p-4 md:p-5 border-b rounded-t border-slate-700">
+                    <h3 class="text-xl font-semibold text-white">Cookie Policy</h3>
+                    <button onclick="closeModal('cookieModal')" type="button"
+                        class="text-slate-400 bg-transparent hover:bg-slate-700 hover:text-white rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="p-4 md:p-5 space-y-4">
+                    <p class="text-base leading-relaxed text-slate-300">
+                        LeetQuery uses essential cookies to ensure the website functions properly (e.g., session
+                        management). We may also use analytical cookies to understand how users interact with our site
+                        to improve the user experience.
+                    </p>
+                    <p class="text-base leading-relaxed text-slate-300">
+                        By using our website, you consent to our use of cookies as described in this policy. You can
+                        manage your cookie preferences through your browser settings.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function (event) {
+            if (event.target.classList.contains('fixed')) {
+                event.target.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+    </script>
+
 </body>
+
 </html>
